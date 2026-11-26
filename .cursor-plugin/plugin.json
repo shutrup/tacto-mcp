@@ -1,0 +1,23 @@
+{
+  "name": "tacto",
+  "displayName": "Tacto — Time Tracking for Trello",
+  "version": "1.0.1",
+  "description": "Log time on Trello cards, check estimates and team reports, prepare client billing totals, and create or move cards from Cursor.",
+  "author": {
+    "name": "CustomApp",
+    "email": "tacto@customapp.tech",
+    "url": "https://chrono.customapp.tech/docs/"
+  },
+  "homepage": "https://chrono.customapp.tech/docs/ai-assistant.html",
+  "repository": "https://github.com/shutrup/tacto-mcp",
+  "license": "MIT",
+  "keywords": [
+    "trello",
+    "time-tracking",
+    "mcp",
+    "project-management",
+    "timesheet",
+    "invoices"
+  ],
+  "mcpServers": "./.mcp.json"
+}
