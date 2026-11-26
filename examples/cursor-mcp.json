@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "tacto": {
+      "url": "https://chrono.customapp.tech/mcp",
+      "headers": {
+        "Authorization": "Bearer catt_your_key"
+      }
+    }
+  }
+}

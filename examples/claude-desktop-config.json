@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "tacto": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://chrono.customapp.tech/mcp",
+        "--header",
+        "Authorization:Bearer catt_your_key"
+      ]
+    }
+  }
+}

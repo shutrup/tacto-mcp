@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.shutrup/tacto",
+  "title": "Tacto — Time Tracking for Trello",
+  "description": "Log time on Trello cards and read time reports. Free during early access.",
+  "version": "1.0.1",
+  "websiteUrl": "https://chrono.customapp.tech/docs/",
+  "icons": [
+    {
+      "src": "https://chrono.customapp.tech/icon-listing-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chrono.customapp.tech/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: 'Bearer catt_…' personal key from Tacto settings. Omit to sign in with Trello via OAuth.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
