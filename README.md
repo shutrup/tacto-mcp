@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://glama.ai/mcp/connectors/io.github.shutrup/tacto"><img src="https://glama.ai/mcp/connectors/io.github.shutrup/tacto/badges/score.svg" alt="Tacto MCP connector"></a>
+  <a href="https://mcpservers.org/servers/shutrup/tacto-mcp"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org"></a>
 </p>
 
 <p align="center">
