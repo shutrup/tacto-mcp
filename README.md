@@ -36,7 +36,7 @@ Its hosted **Model Context Protocol (MCP)** endpoint (`https://chrono.customapp.
 - **Safe preview before saving** — by default, Tacto shows the exact board, card, date, and hours (`before → after` for edits) and waits for your confirmation before anything is written.
 - **Workspace & guest privacy** — respects Trello board visibility, entry rules (required notes, locked reporting periods, weekend rules), and hides tracked hours from outside board guests unless an admin grants access.
 - **Zero local installation** — hosted Streamable HTTP endpoint with **OAuth 2.0** (sign in with Trello) and optional personal `catt_…` keys.
-- **Free during early access** — every feature, any team size, no card required. Teams of up to 3 people stay free after early access.
+- **Free** — every feature, any team size, no card required.
 
 > **Prerequisite:** Enable the **[Tacto Power-Up](https://trello.com/power-ups/6a7496725e6f3dc355d54fb9)** on at least one Trello board first.
 
